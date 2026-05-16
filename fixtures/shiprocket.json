@@ -1,0 +1,20 @@
+[
+  {"shipment_id": "ship_1001", "shipped_at": "2026-04-22T16:00:00Z", "order_id": "order_1001", "shipping_cost_inr": 180, "cod_flag": true,  "pincode": "110001", "courier": "Delhivery", "zone": "Z1"},
+  {"shipment_id": "ship_1002", "shipped_at": "2026-04-24T17:00:00Z", "order_id": "order_1002", "shipping_cost_inr": 220, "cod_flag": true,  "pincode": "751001", "courier": "Delhivery", "zone": "Z4"},
+  {"shipment_id": "ship_1003", "shipped_at": "2026-04-27T17:00:00Z", "order_id": "order_1003", "shipping_cost_inr": 240, "cod_flag": true,  "pincode": "800001", "courier": "BlueDart",  "zone": "Z4"},
+  {"shipment_id": "ship_1004", "shipped_at": "2026-04-29T18:00:00Z", "order_id": "order_1004", "shipping_cost_inr": 260, "cod_flag": true,  "pincode": "682001", "courier": "BlueDart",  "zone": "Z5"},
+  {"shipment_id": "ship_1005", "shipped_at": "2026-05-01T20:00:00Z", "order_id": "order_1005", "shipping_cost_inr": 170, "cod_flag": false, "pincode": "110001", "courier": "Delhivery", "zone": "Z1"},
+  {"shipment_id": "ship_1006", "shipped_at": "2026-05-04T11:00:00Z", "order_id": "order_1006", "shipping_cost_inr": 230, "cod_flag": true,  "pincode": "751001", "courier": "Delhivery", "zone": "Z4"},
+  {"shipment_id": "ship_1007", "shipped_at": "2026-05-07T15:00:00Z", "order_id": "order_1007", "shipping_cost_inr": 250, "cod_flag": true,  "pincode": "800001", "courier": "BlueDart",  "zone": "Z4"},
+  {"shipment_id": "ship_1008", "shipped_at": "2026-05-10T16:00:00Z", "order_id": "order_1008", "shipping_cost_inr": 270, "cod_flag": true,  "pincode": "682001", "courier": "BlueDart",  "zone": "Z5"},
+
+  {"shipment_id": "ship_2001", "shipped_at": "2026-04-23T16:00:00Z", "order_id": "order_2001", "shipping_cost_inr": 90,  "cod_flag": false, "pincode": "400001", "courier": "Delhivery", "zone": "Z2"},
+  {"shipment_id": "ship_2002", "shipped_at": "2026-04-26T15:00:00Z", "order_id": "order_2002", "shipping_cost_inr": 95,  "cod_flag": false, "pincode": "560001", "courier": "Delhivery", "zone": "Z2"},
+  {"shipment_id": "ship_2003", "shipped_at": "2026-04-30T18:00:00Z", "order_id": "order_2003", "shipping_cost_inr": 105, "cod_flag": false, "pincode": "600001", "courier": "Delhivery", "zone": "Z2"},
+  {"shipment_id": "ship_2004", "shipped_at": "2026-05-03T22:00:00Z", "order_id": "order_2004", "shipping_cost_inr": 85,  "cod_flag": false, "pincode": "400001", "courier": "Delhivery", "zone": "Z2"},
+  {"shipment_id": "ship_2005", "shipped_at": "2026-05-09T13:00:00Z", "order_id": "order_2005", "shipping_cost_inr": 100, "cod_flag": false, "pincode": "560001", "courier": "Delhivery", "zone": "Z2"},
+
+  {"shipment_id": "ship_3001", "shipped_at": "2026-04-25T16:00:00Z", "order_id": "order_3001", "shipping_cost_inr": 150, "cod_flag": true, "pincode": "110001", "courier": "Delhivery", "zone": "Z1"},
+  {"shipment_id": "ship_3002", "shipped_at": "2026-05-02T22:00:00Z", "order_id": "order_3002", "shipping_cost_inr": 160, "cod_flag": true, "pincode": "400001", "courier": "Delhivery", "zone": "Z2"},
+  {"shipment_id": "ship_3003", "shipped_at": "2026-05-08T13:00:00Z", "order_id": "order_3003", "shipping_cost_inr": 175, "cod_flag": true, "pincode": "560001", "courier": "Delhivery", "zone": "Z2"}
+]

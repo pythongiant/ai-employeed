@@ -1,0 +1,20 @@
+[
+  {"id": "ad_A_2026-04-22", "ts": "2026-04-22T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1100, "sku": "SKU-A", "impressions": 18400, "clicks": 320},
+  {"id": "ad_A_2026-04-24", "ts": "2026-04-24T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1180, "sku": "SKU-A", "impressions": 19200, "clicks": 295},
+  {"id": "ad_A_2026-04-27", "ts": "2026-04-27T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1050, "sku": "SKU-A", "impressions": 17800, "clicks": 274},
+  {"id": "ad_A_2026-04-29", "ts": "2026-04-29T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1240, "sku": "SKU-A", "impressions": 20100, "clicks": 311},
+  {"id": "ad_A_2026-05-01", "ts": "2026-05-01T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1390, "sku": "SKU-A", "impressions": 21200, "clicks": 342},
+  {"id": "ad_A_2026-05-04", "ts": "2026-05-04T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1220, "sku": "SKU-A", "impressions": 19900, "clicks": 287},
+  {"id": "ad_A_2026-05-07", "ts": "2026-05-07T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1310, "sku": "SKU-A", "impressions": 20400, "clicks": 301},
+  {"id": "ad_A_2026-05-10", "ts": "2026-05-10T00:00:00Z", "campaign_id": "camp_A_acq", "campaign_name": "SKU-A_acquisition", "adset_id": "adset_A1", "spend_inr": 1430, "sku": "SKU-A", "impressions": 22100, "clicks": 330},
+
+  {"id": "ad_B_2026-04-23", "ts": "2026-04-23T00:00:00Z", "campaign_id": "camp_B_acq", "campaign_name": "SKU-B_acquisition", "adset_id": "adset_B1", "spend_inr": 640, "sku": "SKU-B", "impressions": 10100, "clicks": 122},
+  {"id": "ad_B_2026-04-26", "ts": "2026-04-26T00:00:00Z", "campaign_id": "camp_B_acq", "campaign_name": "SKU-B_acquisition", "adset_id": "adset_B1", "spend_inr": 580, "sku": "SKU-B", "impressions":  9400, "clicks": 110},
+  {"id": "ad_B_2026-04-30", "ts": "2026-04-30T00:00:00Z", "campaign_id": "camp_B_acq", "campaign_name": "SKU-B_acquisition", "adset_id": "adset_B1", "spend_inr": 720, "sku": "SKU-B", "impressions": 11200, "clicks": 144},
+  {"id": "ad_B_2026-05-03", "ts": "2026-05-03T00:00:00Z", "campaign_id": "camp_B_acq", "campaign_name": "SKU-B_acquisition", "adset_id": "adset_B1", "spend_inr": 690, "sku": "SKU-B", "impressions": 10700, "clicks": 131},
+  {"id": "ad_B_2026-05-09", "ts": "2026-05-09T00:00:00Z", "campaign_id": "camp_B_acq", "campaign_name": "SKU-B_acquisition", "adset_id": "adset_B1", "spend_inr": 710, "sku": "SKU-B", "impressions": 11050, "clicks": 139},
+
+  {"id": "ad_C_2026-04-25", "ts": "2026-04-25T00:00:00Z", "campaign_id": "camp_C_acq", "campaign_name": "SKU-C_acquisition", "adset_id": "adset_C1", "spend_inr": 480, "sku": "SKU-C", "impressions": 7400, "clicks": 92},
+  {"id": "ad_C_2026-05-02", "ts": "2026-05-02T00:00:00Z", "campaign_id": "camp_C_acq", "campaign_name": "SKU-C_acquisition", "adset_id": "adset_C1", "spend_inr": 510, "sku": "SKU-C", "impressions": 8000, "clicks": 99},
+  {"id": "ad_C_2026-05-08", "ts": "2026-05-08T00:00:00Z", "campaign_id": "camp_C_acq", "campaign_name": "SKU-C_acquisition", "adset_id": "adset_C1", "spend_inr": 540, "sku": "SKU-C", "impressions": 8300, "clicks": 105}
+]
