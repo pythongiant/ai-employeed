@@ -115,20 +115,28 @@ single entry point. Each merchant's sync is an independent job, returns a
 retries are safe.
 
 `scripts/fanout_demo.py --merchants 200 --workers 16` runs the full
-ingest+agent loop for 200 synthetic tenants in **~1.3s** on a laptop. At that
+ingest+agent loop for 200 synthetic tenants in **~2s** on a laptop. At that
 ratio 10k tenants × 6h cadence is well within a single Celery worker pool.
 
 ## 2. Webhook fan-out (~1k merchants)
 
-**What breaks:** polling at 6h cadence is wasteful but fine; **but** Shopify
-and Meta both push webhooks for new orders / spend updates. A single FastAPI
+**What breaks:** polling at 6h cadence is fine for the long tail, but
+Shopify and Meta both push for new orders / spend updates. A single FastAPI
 endpoint will get hammered when 1k stores all push at once during a flash sale.
 
-**What's built:** nothing yet — sketched. Pattern: webhook handler is a thin
-HTTP endpoint that validates HMAC, pushes raw payload to a queue, returns 200.
-Workers drain the queue and write to `events`. Our `(merchant_id, source,
-source_id, event_type)` unique constraint means duplicate webhooks are safely
-deduped, no double-counting.
+**What's built:** `POST /webhook/{source}` in `app/services/webhooks.py` —
+takes one payload, runs it through the *same* connector `normalize()` the
+puller uses, writes the resulting `Event`. Dedupe is the existing
+`(merchant_id, source, source_id, event_type)` unique key, so replays and
+race-driven duplicates are no-ops (the receiver returns `{status: "duplicate"}`
+instead of inserting). The write is currently synchronous inside the request
+handler — fine for now; at the 1k+ regime you'd put a queue (Redis Streams,
+SQS) between receiver and writer so a slow DB can't block the 200 ack.
+
+**Not yet built:** HMAC signature verification per source. The dedupe and
+normalize paths are right; signature verification is a per-merchant secret
+in `Settings` + constant-time compare. Listed in "what I'd do with another
+week."
 
 ## 3. DB connections (~2k merchants)
 
@@ -195,7 +203,7 @@ materialised view so the LLM can query the rollup in one hop.
 | Single-writer Postgres | ~10k | `merchant_id` is the obvious shard key; the wide-table schema means a shard is a self-contained slice. |
 | Tool-use latency × N tenants | always | Chat is per-request, never batched per-tenant. Bottleneck is Together AI, not us. |
 
-`scripts/fanout_demo.py --merchants 200 --workers 16` runs in ~1.3s on this
+`scripts/fanout_demo.py --merchants 200 --workers 16` runs in ~2s on this
 laptop end-to-end (ingest + agent). At that ratio, 10k merchants × 6h cadence
 is ~30 jobs/min — comfortably inside a single Celery worker pool.
 

@@ -16,8 +16,9 @@ Why this shape:
 What this does NOT do (and what we'd add next):
   * Rate limiting per source (Shopify allows ~2 req/s/store on REST).
   * Backoff on 5xx — relies on the queue's native retry policy.
-  * Webhook ingestion (we poll). At 10k merchants × 6h cadence that's fine;
-    above that you flip to webhook-first and use this only for backfills.
+
+Push-side ingest lives in `webhooks.py` (`POST /webhook/{source}`); this
+dispatcher is for the periodic pull and for fan-out backfills.
 """
 from __future__ import annotations
 
