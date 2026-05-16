@@ -14,6 +14,24 @@ so the rest of the system works offline.
 
 ---
 
+## Contents
+
+- [TL;DR — 5-line architecture](#tldr--5-line-architecture)
+- [Run it](#run-it)
+  - [Dashboard](#dashboard)
+- [Scale — what breaks first, what's built](#scale--what-breaks-first-whats-built)
+- [Scale — 1 merchant to 10,000](#scale--1-merchant-to-10000)
+- [Where it breaks](#where-it-breaks)
+- [Connectors — why these three](#connectors--why-these-three)
+- [Schema — why this shape](#schema--why-this-shape)
+- [Chat — tools and citation contract](#chat--tools-and-citation-contract)
+- [Prompts](#prompts)
+- [Agent — Margin Bleed Detector](#agent--margin-bleed-detector)
+- [Hours / sessions](#hours--sessions)
+- [What I'd do with another week](#what-id-do-with-another-week)
+
+---
+
 ## TL;DR — 5-line architecture
 
 1. **Connectors** (`app/connectors/`) — one `BaseConnector` ABC, three concrete
